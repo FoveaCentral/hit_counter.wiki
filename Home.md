@@ -1,1 +1,5 @@
-Welcome to the hit_counter wiki!
+Welcome to the `HitCounter` Wiki!
+
+All documentation outside of GitHub's conventions will be avaliable here.
+
+For a general introduction, consult the [README](https://github.com/ivanoblomov/hit_counter#hitcounter).
