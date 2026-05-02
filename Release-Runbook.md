@@ -8,11 +8,11 @@ To release a new version of the gem:
 4. Tag 3 with version from 1.
 5. Build gem using RubyGems credentials:
     ```bash
-    gem build google_maps_geocoder.gemspec
+    gem build hit_counter.gemspec
     ```
 6. Push gem (with version from 1):
     ```bash
-    gem push google_maps_geocoder-1.0.0.gem
+    gem push hit_counter-1.0.0.gem
     ```
 
 ## Badges
