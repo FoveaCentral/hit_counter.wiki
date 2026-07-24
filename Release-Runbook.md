@@ -14,7 +14,7 @@ To release a new version of the gem:
     git push --tags
     ```
 
-Without Release Action:
+Or, if releasing without [Release Action](https://github.com/FoveaCentral/hit_counter/actions/workflows/release.yml):
 
 4. Build gem using RubyGems credentials:
     ```bash
